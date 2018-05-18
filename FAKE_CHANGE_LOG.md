@@ -16,3 +16,4 @@
 2018-05-12 18:59:29 +0000 - refactor module
 2018-05-14 17:43:26 +0000 - fix issue
 2018-05-14 16:55:52 +0000 - refactor module
+2018-05-18 11:27:25 +0000 - improve function
