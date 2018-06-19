@@ -56,3 +56,4 @@
 2018-06-16 09:48:04 +0000 - improve function
 2018-06-16 17:42:03 +0000 - update docs
 2018-06-16 15:23:23 +0000 - update docs
+2018-06-19 15:57:21 +0000 - improve function
